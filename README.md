@@ -122,4 +122,4 @@ https://opencad-abu.github.io/oapy-docs-zh/
 
 ## License
 
-Private — 仅限内部使用
+MIT-NC（MIT + No-Claude 附加条款，NC = No Claude；见 [LICENSE](LICENSE)）。
